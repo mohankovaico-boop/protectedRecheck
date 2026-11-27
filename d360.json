@@ -6,31 +6,7 @@
   "nodes": [
     {
       "paths": [
-        { "langs": ["en"], "path": "getting-started-guides/README.md" }
-      ],
-      "children": [
-        {
-          "paths": [
-            { "langs": ["en"], "path": "getting-started-guides/getting-started-guides-1-1.md" }
-          ]
-        }
-      ]
-    },
-    {
-      "paths": [
-        { "langs": ["en"], "path": "how-to-guides/README.md" }
-      ],
-      "children": [
-        {
-          "paths": [
-            { "langs": ["en"], "path": "how-to-guides/how-to-guides-1.md" }
-          ]
-        }
-      ]
-    },
-    {
-      "paths": [
-        { "langs": ["en"], "path": "getting-started-guides/README.md" }
+        { "langs": ["en"], "path": "getting-started-guides-2/README.md" }
       ],
       "children": [
         {
@@ -42,17 +18,36 @@
     },
     {
       "paths": [
-        { "langs": ["en"], "path": "how-to-guides/README.md" }
+        { "langs": ["en"], "path": "how-to-guides-2/README.md" }
       ],
       "children": [
         {
           "paths": [
             { "langs": ["en"], "path": "how-to-guides/how-to-guides-1.md" }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "getting-started-guides/README.md" }
+      ],
+      "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "how-to-guides/sss.md" }
+            { "langs": ["en"], "path": "getting-started-guides/getting-started-guides-1-2.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "how-to-guides/README.md" }
+      ],
+      "children": [
+        {
+          "paths": [
+            { "langs": ["en"], "path": "how-to-guides/how-to-guides-1-2.md" }
           ]
         }
       ]
