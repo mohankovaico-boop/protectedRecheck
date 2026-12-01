@@ -13,7 +13,7 @@ feedback:
 
 ## <span style="background:transparent;font-family:Arial;font-size:23pt;font-weight:700;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;" type="spanMark"><strong>Getting Started with [Product/Service Name]</strong></span>
 
-## <span style="background:transparent;font-family:Arial;font-size:17pt;font-weight:700;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;" type="spanMark"><strong>Introduction</strong></span>
+## <span type="spanMark" style="background: transparent; font-family: Arial; font-size: 17pt; font-weight: 700; font-style:normal; font-variant:normal; text-decoration:none; vertical-align:baseline"><strong>Introduction</strong></span>
 
 <p dir="ltr" style="line-height: 1.38; margin-top: 12pt; margin-bottom: 12pt"><span type="spanMark" style="background:transparent;font-family:Arial;font-size:11pt;font-weight:400;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;">[Brief overview of what the product/service is and its benefits.] PROT1122</span></p>
 
@@ -54,3 +54,5 @@ feedback:
 ## <span style="background:transparent;font-family:Arial;font-size:17pt;font-weight:700;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;" type="spanMark"><strong>Conclusion</strong></span>
 
 <p style="line-height:1.38;margin-top:12pt;margin-bottom:12pt;" dir="ltr"><span style="background:transparent;font-family:Arial;font-size:11pt;font-weight:400;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;" type="spanMark">[Encouragement to start using the product/service and links to further resources.]</span></p>
+
+<p dir="ltr" style="line-height: 1.38; margin-top: 12pt; margin-bottom: 12pt"><span type="spanMark" style="background:transparent;font-family:Arial;font-size:11pt;font-weight:400;background-color:transparent;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;">PROT1127 protected-branch edit.</span></p>
