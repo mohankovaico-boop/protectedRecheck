@@ -11,7 +11,7 @@
       "children": [
         {
           "paths": [
-            { "langs": ["en"], "path": "getting-started-guides/getting-started-guides-1-1.md" }
+            { "langs": ["en"], "path": "getting-started-guides/getting-started-guides-1-1-1.md" }
           ]
         }
       ]
@@ -50,6 +50,11 @@
             { "langs": ["en"], "path": "how-to-guides/how-to-guides-1-2.md" }
           ]
         }
+      ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "how-to-guides-3/README.md" }
       ]
     }
   ]
